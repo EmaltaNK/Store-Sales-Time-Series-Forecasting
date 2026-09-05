@@ -28,6 +28,10 @@ Kaggle-style multi-source retail data covering 2013–2017:
 
 **XGBoost was chosen as the final model.** The lesson: for retail data driven by promotions, holidays, and calendar effects, well-engineered features plus gradient boosting beat a pure statistical time-series model.
 
+## Conclusion
+
+XGBoost is the final model: with lag, rolling, calendar, and holiday features plus 5-fold time-series CV, it averaged MAE ~50.28 / RMSE ~173.60 and clearly beat the SARIMAX baseline (MAE ~46,412 / RMSE ~68,500). The business payoff is practical — more accurate weekly forecasts mean better stock levels, staffing, and promotion timing. The core lesson: when sales are driven by promotions, holidays, and calendar effects, feature engineering plus gradient boosting wins over a pure statistical model.
+
 ## Files
 
 - `Store-Sales Time Series Forcasting.ipynb` — full workflow (135 cells: EDA, merging, feature engineering, SARIMAX, XGBoost, submission)
